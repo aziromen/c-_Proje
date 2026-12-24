@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "file:C:/Users/efe/AppData/Local/Temp/4e5685e5-9471-48d5-a646-0b7d7b8a1889_CSharp-Bilgi-Bankasi.zip.889/Final-Projesi/01-Kavramlar/Donguler.md",
+                "file": "Günlük.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,11 +38,38 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Donguler"
+              "title": "Günlük"
+            }
+          },
+          {
+            "id": "ac2a66c8296a86e2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/efe/AppData/Local/Temp/f77585c8-17a9-475a-bd6c-7aa006bb7f70_CSharp-Bilgi-Bankasi.zip.f70/Final-Projesi/Sablonlar/Kavram-Sablonu.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Kavram-Sablonu"
+            }
+          },
+          {
+            "id": "03b6b7dfb0e8e10a",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Yeni sekme"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -209,8 +236,9 @@
       "bases:Yeni taban oluştur": false
     }
   },
-  "active": "eee8fe4b249966b0",
+  "active": "03b6b7dfb0e8e10a",
   "lastOpenFiles": [
+    "file:C:/Users/efe/AppData/Local/Temp/f77585c8-17a9-475a-bd6c-7aa006bb7f70_CSharp-Bilgi-Bankasi.zip.f70/Final-Projesi/Sablonlar/Kavram-Sablonu.md",
     "Koşul Yapıları.md",
     "file:C:/Users/efe/AppData/Local/Temp/1131c869-709d-41b1-a096-b12dc298bc80_CSharp-Bilgi-Bankasi.zip.c80/Final-Projesi/01-Kavramlar/Metotlar.md",
     "file:C:/Users/efe/AppData/Local/Temp/fdd2901b-1214-47cd-9390-a00aa63d1bfb_CSharp-Bilgi-Bankasi.zip.bfb/Final-Projesi/01-Kavramlar/Kapsulleme.md",
@@ -235,7 +263,6 @@
     "Günlük.md",
     "Hata Çözümleri.md",
     "file:C:/Users/efe/Desktop/c_bilgi_bankas_proje_dosyas.md",
-    "Diziler.md",
-    "Döngünler.md"
+    "Diziler.md"
   ]
 }

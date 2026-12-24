@@ -5,4 +5,9 @@
 - Dosyalar Git'e bağlandı
 - İlk commit oluşturuldu
 
-# 24.12.2026 
+# 24.12.2026
+
+- Yeni notlar yazıldı
+- Commitlendi
+- 
+ 

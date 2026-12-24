@@ -1,0 +1,16 @@
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\efe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\efe.AssemblyInfoInputs.cache
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\efe.AssemblyInfo.cs
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\efe.csproj.CoreCompileInputs.cache
+C:\Users\efe\Desktop\efe\efe\bin\Debug\net11.0\efe.exe
+C:\Users\efe\Desktop\efe\efe\bin\Debug\net11.0\efe.deps.json
+C:\Users\efe\Desktop\efe\efe\bin\Debug\net11.0\efe.runtimeconfig.json
+C:\Users\efe\Desktop\efe\efe\bin\Debug\net11.0\efe.runtimeconfig.dev.json
+C:\Users\efe\Desktop\efe\efe\bin\Debug\net11.0\efe.dll
+C:\Users\efe\Desktop\efe\efe\bin\Debug\net11.0\efe.pdb
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\efe.dll
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\refint\efe.dll
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\efe.pdb
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\efe.genruntimeconfig.cache
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\ref\efe.dll
+C:\Users\efe\Desktop\efe\efe\obj\Debug\net11.0\efe.csproj.Up2Date
