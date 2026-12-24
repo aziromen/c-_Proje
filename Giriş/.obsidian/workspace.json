@@ -4,40 +4,45 @@
     "type": "split",
     "children": [
       {
-        "id": "50bbf2ddd22509dd",
+        "id": "e9df514cc7ba4c7c",
         "type": "tabs",
         "children": [
           {
-            "id": "10188fa1a80c2ee7",
+            "id": "8002eaa20889fb31",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Diziler.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "Diziler"
             }
-          }
-        ]
-      },
-      {
-        "id": "3397b9822b955448",
-        "type": "tabs",
-        "children": [
+          },
           {
-            "id": "6dfd5fd5a758face",
+            "id": "eee8fe4b249966b0",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Grafik Görünümü"
+              "type": "markdown",
+              "state": {
+                "file": "file:C:/Users/efe/AppData/Local/Temp/4e5685e5-9471-48d5-a646-0b7d7b8a1889_CSharp-Bilgi-Bankasi.zip.889/Final-Projesi/01-Kavramlar/Donguler.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Donguler"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -204,15 +209,33 @@
       "bases:Yeni taban oluştur": false
     }
   },
-  "active": "10188fa1a80c2ee7",
+  "active": "eee8fe4b249966b0",
   "lastOpenFiles": [
     "Koşul Yapıları.md",
+    "file:C:/Users/efe/AppData/Local/Temp/1131c869-709d-41b1-a096-b12dc298bc80_CSharp-Bilgi-Bankasi.zip.c80/Final-Projesi/01-Kavramlar/Metotlar.md",
+    "file:C:/Users/efe/AppData/Local/Temp/fdd2901b-1214-47cd-9390-a00aa63d1bfb_CSharp-Bilgi-Bankasi.zip.bfb/Final-Projesi/01-Kavramlar/Kapsulleme.md",
+    "file:C:/Users/efe/AppData/Local/Temp/daf2c48e-7d9a-4882-9acf-acef75c62dc8_CSharp-Bilgi-Bankasi.zip.dc8/Final-Projesi/01-Kavramlar/Kosullu-Ifadeler.md",
+    "Kapsulleme.md",
+    "Kosullu-Ifadeler.md",
+    "Siniflar-ve-Nesneler.md",
+    "Sınıflar ve Nesneler.md",
+    "Metotlar.md",
+    "file:C:/Users/efe/AppData/Local/Temp/12d85ff5-5b3d-415e-848b-50d74e7488de_CSharp-Bilgi-Bankasi.zip.8de/Final-Projesi/01-Kavramlar/Kalitim.md",
+    "file:C:/Users/efe/AppData/Local/Temp/c7f1541a-029c-4668-8f45-e3cbd915e171_CSharp-Bilgi-Bankasi.zip.171/Final-Projesi/01-Kavramlar/Siniflar-ve-Nesneler.md",
+    "Kalitim.md",
+    "file:C:/Users/efe/AppData/Local/Temp/33da2749-18c6-4882-8a91-cbe22f94c54b_CSharp-Bilgi-Bankasi.zip.54b/Final-Projesi/01-Kavramlar/Siniflar-ve-Nesneler.md",
+    "file:C:/Users/efe/AppData/Local/Temp/b56ed294-4d8f-4ce0-83af-f7ce766b6d01_CSharp-Bilgi-Bankasi.zip.d01/Final-Projesi/01-Kavramlar/CSharp.md",
+    "file:C:/Users/efe/AppData/Local/Temp/452b2185-1006-4572-a764-8d339767b80e_CSharp-Bilgi-Bankasi.zip.80e/Final-Projesi/00-Giris/README.md",
+    "CShrap.md",
+    "file:C:/Users/efe/AppData/Local/Temp/75180eae-532a-4785-928f-c2bc528362b4_CSharp-Bilgi-Bankasi.zip.2b4/Final-Projesi/01-Kavramlar/Siniflar-ve-Nesneler.md",
+    "README.md",
+    "file:C:/Users/efe/AppData/Local/Temp/63842077-3a4a-4b6b-8ff5-43bae112cfdb_CSharp-Bilgi-Bankasi.zip.fdb/Final-Projesi/00-Giris/README.md",
+    "file:C:/Users/efe/AppData/Local/Temp/ba3bf3b8-326b-4d0c-89d6-cc7da76db8b1_CSharp-Bilgi-Bankasi.zip.8b1/Final-Projesi/01-Kavramlar/Degiskenler-ve-Veri-Tipleri.md",
+    "file:C:/Users/efe/AppData/Local/Temp/6336464c-ddd9-478b-b665-777284cc1caa_CSharp-Bilgi-Bankasi.zip.caa/Final-Projesi/01-Kavramlar/CSharp.md",
     "Günlük.md",
     "Hata Çözümleri.md",
-    "README.md",
     "file:C:/Users/efe/Desktop/c_bilgi_bankas_proje_dosyas.md",
     "Diziler.md",
-    "Döngünler.md",
-    "Değişkenler ve Veri tipleri.md"
+    "Döngünler.md"
   ]
 }

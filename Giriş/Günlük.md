@@ -4,3 +4,5 @@
 - Klasör ve dosyalar oluşturuldu
 - Dosyalar Git'e bağlandı
 - İlk commit oluşturuldu
+
+# 24.12.2026 

@@ -15,6 +15,9 @@
 
 
 # Etiketler
+
+- [[CShrap]]
+- [[Sınıflar ve Nesneler]]
 - [[Değişkenler ve Veri tipleri]]
 - [[Koşul Yapıları]]
 - [[Döngünler]]
